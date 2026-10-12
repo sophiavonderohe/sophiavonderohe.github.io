@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sophia von der Ohe | Marine Biology &amp; Environmental Science</title>
+    <meta name="description" content="Portfolio of Sophia von der Ohe, a University of Washington student researching marine ecology, eelgrass and harmful algal blooms, parasites, and conservation.">
+    <meta name="author" content="Sophia von der Ohe">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <meta name="keywords" content="Sophia von der Ohe, Marine Biology, University of Washington, Wood Lab, Friday Harbor Labs, eelgrass, harmful algal blooms, parasitology, scientific diving, GIS, R">
+    <meta property="og:title" content="Sophia von der Ohe | Portfolio">
+    <meta property="og:description" content="Marine Biology &amp; ESRM at the University of Washington. Field research from eelgrass meadows to alpine salamander ponds.">
+    <meta property="og:image" content="https://sophiavonderohe.github.io/images/fhl-survey-dive.jpg">
+    <meta property="og:url" content="https://sophiavonderohe.github.io">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="google-site-verification" content="AmQ06UMet4XRzjM63zb1Jj4HO-_CKFeb8uuLy332yYw" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <h1>Sophia von der Ohe</h1>
+        <p class="tagline">Marine Biology &amp; Environmental Science &middot; University of Washington</p>
+        <nav class="nav-links">
+            <a href="#map-section">Map</a>
+            <a href="#research">Research</a>
+            <a href="#leadership">Field Leadership</a>
+            <a href="#conservation">Conservation</a>
+            <a href="#art">Art</a>
+            <a href="#skills">Skills</a>
+            <a href="mailto:sgvdo@uw.edu" class="btn-outline">Contact</a>
+            <a href="vonderOhe_Sophia_Resume.pdf" target="_blank" class="btn-outline">Resume</a>
+        </nav>
+    </header>
+
+    <section class="intro-container">
+        <div class="intro-image">
+            <img src="images/sophia-portrait.jpg" alt="Sophia von der Ohe holding a crab on a rocky beach">
+        </div>
+        <div class="intro-text">
+            <h2>Hi, I'm Sophia!</h2>
+            <p>I'm a University of Washington undergraduate double majoring in <strong>Marine Biology</strong> and <strong>Environmental Science &amp; Terrestrial Resource Management</strong>, with a minor in <strong>Quantitative Science</strong>.</p>
+            <p>My research has taken me from eelgrass meadows in the San Juan Islands to alpine salamander ponds in Colorado. I use field work, GIS, and R to ask how habitats shape the species that live in them. When I'm not doing research, I'm usually leading students into the backcountry.</p>
+            <div class="chip-row">
+                <span class="chip">Scientific Diver</span>
+                <span class="chip">PADI Rescue Diver</span>
+                <span class="chip">Wilderness First Responder</span>
+                <span class="chip">UW Honors Program</span>
+                <span class="chip">Purple &amp; Gold Scholar</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="map-section">
+        <h2 class="section-title">Experience Map</h2>
+        <p class="section-intro">Click a pin to jump to that project.</p>
+        <div id="map"></div>
+    </section>
+
+    <section id="research">
+        <h2 class="section-title">Research Experience</h2>
+        <div class="content-grid">
+            <a href="wood-lab.html" class="item-card">
+                <div class="status-badge current">Current</div>
+                <img src="images/parasites-illustration.jpg" class="card-img" alt="Wood Lab (UW SAFS)" loading="lazy">
+                <div class="card-content">
+                    <span class="card-date">Spring 2025 &ndash; Present</span>
+                    <h3>Wood Lab (UW SAFS)</h3>
+                    <p>Parasite&ndash;invasive species research in R, lionfish dissection, and a parasitology teaching module.</p>
+                </div>
+            </a>
+            <a href="eelgrass.html" class="item-card">
+                <div class="status-badge current">Current</div>
+                <img src="images/eelgrass.jpg" class="card-img" alt="Eelgrass Research" loading="lazy">
+                <div class="card-content">
+                    <span class="card-date">2025 &ndash; Present</span>
+                    <h3>Eelgrass Research</h3>
+                    <p>Do eelgrass meadows protect shellfish from toxic algae, or trap it? A 33,000-sample spatial analysis of Puget Sound.</p>
+                </div>
+            </a>
+            <a href="friday-harbor.html" class="item-card">
+                <div class="status-badge new">New</div>
+                <img src="images/fhl-survey-dive.jpg" class="card-img" alt="Friday Harbor Labs" loading="lazy">
+                <div class="card-content">
+                    <span class="card-date">Summer 2026</span>
+                    <h3>Friday Harbor Labs</h3>
+                    <p>Marine Subtidal Ecology, scientific diver certification, and an underwater field study of eelgrass and water flow.</p>
+                </div>
+            </a>
+            <a href="onrc.html" class="item-card">
+                <img src="images/onrc.jpg" class="card-img" alt="Olympic Natural Resources Center" loading="lazy">
+                <div class="card-content">
+                    <span class="card-date">Summer 2025</span>
+                    <h3>Olympic Natural Resources Center</h3>
+                    <p>Forest experiment plots, plant ID, soil and HAB sample processing in Forks, WA, plus a public talk.</p>
+                </div>
+            </a>
+            <a href="rmbl.html" class="item-card">
+                <img src="images/rmbl-salamander.jpg" class="card-img" alt="Rocky Mountain Biological Lab" loading="lazy">
+                <div class="card-content">
+                    <span class="card-date">Summer 2024 &middot; REU</span>
+                    <h3>Rocky Mountain Biological Lab</h3>
+                    <p>Independent field research: do tiger salamanders use biofluorescence to choose mates?</p>
+                </div>
+            </a>
+            <a href="sea-education.html" class="item-card">
+                <img src="images/sea.jpg" class="card-img" alt="SEA Education Association" loading="lazy">
+                <div class="card-content">
+                    <span class="card-date">Summer 2022</span>
+                    <h3>SEA Education Association</h3>
+                    <p>Oceanographic sampling, navigation, and sail handling aboard the SSV <em>Corwith Cramer</em>.</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <section id="leadership">
+        <h2 class="section-title">Field Leadership &amp; Education</h2>
+        <div class="content-grid">
+            <a href="uwild.html" class="item-card">
+                <div class="status-badge current">Current</div>
+                <img src="images/uwild.jpg" class="card-img" alt="UWild Adventures" loading="lazy">
+                <div class="card-content">
+                    <span class="card-date">May 2024 &ndash; Present</span>
+                    <h3>UWild Adventures</h3>
+                    <p>Trip leader for hiking, backpacking, sea kayaking, snowshoeing, and Nordic ski trips.</p>
+                </div>
+            </a>
+            <a href="peaks-professors.html" class="item-card">
+                <div class="status-badge current">Current</div>
+                <img src="images/peaks.jpg" class="card-img" alt="Peaks and Professors" loading="lazy">
+                <div class="card-content">
+                    <span class="card-date">Nov 2024 &ndash; Present</span>
+                    <h3>Peaks and Professors</h3>
+                    <p>Organizing and leading day hikes that pair UW students with professors.</p>
+                </div>
+            </a>
+            <a href="seattle-aquarium.html" class="item-card">
+                <img src="images/aquarium.jpg" class="card-img" alt="Seattle Aquarium" loading="lazy">
+                <div class="card-content">
+                    <span class="card-date">2024 &ndash; 2025</span>
+                    <h3>Seattle Aquarium</h3>
+                    <p>Habitat Interpreter teaching visitors about Salish Sea habitats and conservation.</p>
+                </div>
+            </a>
+            <a href="heal-the-bay.html" class="item-card">
+                <img src="images/heal-the-bay.jpg" class="card-img" alt="Heal the Bay" loading="lazy">
+                <div class="card-content">
+                    <span class="card-date">2020 &ndash; 2023</span>
+                    <h3>Heal the Bay</h3>
+                    <p>Aquarist, Public Programs Coordinator, MPA surveyor, and Storm Response Team volunteer.</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <section id="conservation">
+        <h2 class="section-title">Conservation &amp; Service</h2>
+        <div class="content-grid">
+            <a href="conservation-dives.html" class="item-card">
+                <img src="images/dives.jpg" class="card-img" alt="Conservation Dives" loading="lazy">
+                <div class="card-content">
+                    <span class="card-date">Bali &middot; Belize</span>
+                    <h3>Conservation Dives</h3>
+                    <p>Lionfish removal, crown-of-thorns starfish removal, and reef restoration.</p>
+                </div>
+            </a>
+            <a href="hb-club.html" class="item-card">
+                <div class="card-img placeholder">Heal the Bay Club</div>
+                <div class="card-content">
+                    <span class="card-date">Founder &amp; President</span>
+                    <h3>Heal the Bay Club</h3>
+                    <p>The environmental service and advocacy club I started in high school.</p>
+                </div>
+            </a>
+            <a href="nmf.html" class="item-card">
+                <img src="images/nmf.jpg" class="card-img" alt="National Marine Mammal Foundation" loading="lazy">
+                <div class="card-content">
+                    <span class="card-date">Youth Action Council</span>
+                    <h3>National Marine Mammal Foundation</h3>
+                    <p>Surveyed 121 teens on why so few know about the endangered Southern Resident orcas.</p>
+                </div>
+            </a>
+            <a href="boreal-toad.html" class="item-card">
+                <img src="images/boreal-toad.jpg" class="card-img" alt="Colorado Parks and Wildlife" loading="lazy">
+                <div class="card-content">
+                    <span class="card-date">Volunteer</span>
+                    <h3>Colorado Parks and Wildlife</h3>
+                    <p>Boreal toad recovery in Carbondale, CO.</p>
+                </div>
+            </a>
+            <a href="pack-forest.html" class="item-card">
+                <img src="images/pack-forest.jpg" class="card-img" alt="Pack Forest, Ettl Lab" loading="lazy">
+                <div class="card-content">
+                    <span class="card-date">Volunteer</span>
+                    <h3>Pack Forest, Ettl Lab</h3>
+                    <p>Redwood reintroduction project at UW's Pack Forest.</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <section id="art">
+        <h2 class="section-title">Scientific Illustration</h2>
+        <div class="content-grid">
+            <a href="wood-lab-illustrations.html" class="item-card">
+                <img src="images/hosts.jpg" class="card-img top" alt="Paints &amp; Parasites" loading="lazy">
+                <div class="card-content">
+                    <span class="card-date">Scientific illustration</span>
+                    <h3>Paints &amp; Parasites</h3>
+                    <p>Digital and watercolor illustrations for an elementary parasitology learning module.</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2 class="section-title">Skills &amp; Honors</h2>
+        <div class="skills-grid">
+            <div class="skill-box">
+                <h3>Research &amp; Data</h3>
+                <ul>
+                    <li>R (tidyverse, ggplot2, sf, GLMs)</li>
+                    <li>GIS &amp; spatial analysis</li>
+                    <li>Experimental design &amp; statistics</li>
+                    <li>Scientific writing &amp; presenting</li>
+                </ul>
+            </div>
+            <div class="skill-box">
+                <h3>Field &amp; Lab</h3>
+                <ul>
+                    <li>Subtidal surveys (transects, quadrats)</li>
+                    <li>Forest inventory &amp; plant ID</li>
+                    <li>Dissection &amp; parasite ID</li>
+                    <li>Water, soil &amp; HAB sample processing</li>
+                </ul>
+            </div>
+            <div class="skill-box">
+                <h3>Certifications</h3>
+                <ul>
+                    <li>Scientific Diver</li>
+                    <li>PADI Rescue Diver</li>
+                    <li>Wilderness First Responder</li>
+                </ul>
+            </div>
+            <div class="skill-box">
+                <h3>Awards &amp; Honors</h3>
+                <ul>
+                    <li>UW Honors Program</li>
+                    <li>UW Purple and Gold Scholarship</li>
+                    <li>UW Dean's List (Autumn '24, Winter '25, Autumn '25)</li>
+                    <li>AP Scholar with Distinction</li>
+                    <li>CSF Sealbearer</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        var map = L.map('map', { scrollWheelZoom: false, worldCopyJump: true });
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '&copy; OpenStreetMap contributors', maxZoom: 18
+        }).addTo(map);
+
+        /* To add a pin: copy a line and change the name, [latitude, longitude], and page. */
+        var locations = [
+            {n: "Wood Lab", c: [47.6515, -122.3129], u: "wood-lab.html"},
+            {n: "Eelgrass Research", c: [47.6515, -122.3129], u: "eelgrass.html"},
+            {n: "Peaks & Professors", c: [47.6548, -122.3078], u: "peaks-professors.html"},
+            {n: "UWild Adventures", c: [47.6503, -122.3038], u: "uwild.html"},
+            {n: "Seattle Aquarium", c: [47.6075, -122.3431], u: "seattle-aquarium.html"},
+            {n: "Friday Harbor Labs", c: [48.5454, -123.0125], u: "friday-harbor.html"},
+            {n: "ONRC Forks", c: [47.9423, -124.3854], u: "onrc.html"},
+            {n: "Pack Forest", c: [46.8427, -122.2893], u: "pack-forest.html"},
+            {n: "RMBL, Colorado", c: [38.9586, -106.9878], u: "rmbl.html"},
+            {n: "Boreal Toad Recovery", c: [39.4022, -107.2112], u: "boreal-toad.html"},
+            {n: "SEA, Woods Hole", c: [41.5265, -70.6731], u: "sea-education.html"},
+            {n: "Heal the Bay", c: [34.0101, -118.4961], u: "heal-the-bay.html"},
+            {n: "Heal the Bay Club", c: [34.0483, -118.5204], u: "hb-club.html"},
+            {n: "NMMF San Diego", c: [32.7231, -117.2346], u: "nmf.html"},
+            {n: "Belize Lionfish Removal", c: [16.8219, -88.1065], u: "conservation-dives.html"},
+            {n: "Bali Reef Restoration", c: [-8.1481, 114.6540], u: "conservation-dives.html"}
+        ];
+
+        var icon = L.divIcon({
+            className: '',
+            html: '<div class="pin-container"><img class="pin-icon" alt="" src="https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon-2x.png"></div>',
+            iconSize: [25, 41], iconAnchor: [12, 41], tooltipAnchor: [0, -34]
+        });
+
+        var seen = {}, bounds = [];
+        locations.forEach(function (loc) {
+            var lat = loc.c[0], lng = loc.c[1];
+            var key = lat.toFixed(2) + ':' + lng.toFixed(2);
+            if (seen[key]) {               // nudge pins that share a spot so both are clickable
+                var k = seen[key]++;
+                lat += Math.cos(k * 0.8) * 0.005 * k;
+                lng += Math.sin(k * 0.8) * 0.005 * k;
+            } else { seen[key] = 1; }
+            L.marker([lat, lng], { icon: icon })
+                .addTo(map)
+                .bindTooltip(loc.n)
+                .on('click', function () { window.location.href = loc.u; });
+            bounds.push([lat, lng]);
+        });
+
+        // Open the map showing every pin
+        map.fitBounds(bounds, { padding: [30, 30] });
+    });
+    </script>
+
+    <footer class="site-footer">
+        <div class="social-ribbon">
+            <a href="mailto:sgvdo@uw.edu">sgvdo@uw.edu</a>
+            <a href="https://www.linkedin.com/in/sophia-von-der-ohe" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://www.instagram.com/vonder.voyage" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.facebook.com/sophia.vonderohe.73/" target="_blank" rel="noopener">Facebook</a>
+        </div>
+        &copy; 2026 Sophia von der Ohe &middot; University of Washington
+    </footer>
+    <script src="site.js"></script>
+</body>
+</html>

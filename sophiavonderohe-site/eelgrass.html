@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eelgrass Research | Sophia von der Ohe</title>
+    <meta name="description" content="Independent research on eelgrass meadows and harmful algal bloom toxicity in Puget Sound.">
+    <meta name="author" content="Sophia von der Ohe">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="page-header has-hero" style="--hero: url('images/eelgrass.jpg')">
+        <a href="index.html#research" class="back-link">&larr; Back to research</a><br>
+        <span class="eyebrow">Independent Research &middot; with Dr. Padilla-Gami&ntilde;o &amp; Dr. Trainer</span>
+        <h1>Eelgrass Research</h1>
+        <p class="subtitle">Are eelgrass meadows a shield against harmful algal blooms, or a trap?</p>
+    </header>
+
+    <main class="page">
+        <div class="fact-bar">
+            <div class="fact"><span class="label">Type</span><span class="value">Independent research</span></div>
+            <div class="fact"><span class="label">Dates</span><span class="value">2025 &ndash; Present</span></div>
+            <div class="fact"><span class="label">Region</span><span class="value">Puget Sound &amp; San Juan Islands</span></div>
+            <div class="fact"><span class="label">Methods</span><span class="value">GIS &middot; R &middot; field surveys</span></div>
+        </div>
+        <section class="prose">
+            <p class="lead">Eelgrass (<em>Zostera marina</em>) meadows are among the most important habitats in the Salish Sea. Lab studies have suggested they might also protect nearby shellfish from harmful algal blooms (HABs). My research tests whether that holds up in the real world.</p>
+            <p>The idea, called the <strong>seagrass &ldquo;halo&rdquo; hypothesis</strong>, is that bacteria living on eelgrass suppress toxic algae like <em>Alexandrium</em>. But eelgrass also slows water down, and slow water can hold onto whatever is floating in it. My work asks which effect wins, using two approaches: a basin-wide spatial analysis, then a field experiment on the mechanism behind it.</p>
+        </section>
+
+        <section>
+            <h2 class="section-title">1 &middot; The Habitat Trap</h2>
+            <p class="section-intro">A spatial analysis of seagrass meadows and shellfish toxicity in Puget Sound, completed over the 2025&ndash;26 school year.</p>
+            <div class="stat-grid">
+                <div class="stat"><span class="num">33,253</span><p>sentinel blue mussel samples from 10 years of WA Department of Health biotoxin monitoring</p></div>
+                <div class="stat"><span class="num">+46%</span><p>higher odds of exceeding the toxin safety limit within 500&nbsp;m of seagrass (p&nbsp;&lt;&nbsp;0.001)</p></div>
+                <div class="stat"><span class="num">4% &rarr; 16%</span><p>toxicity rate in Kitsap County, open water vs. near meadows</p></div>
+            </div>
+            <div class="prose" style="margin-top:24px">
+                <p>Using R (<code>sf</code>), I joined every mussel sample to the nearest seagrass meadow in the WA DNR seagrass inventory and compared toxicity near meadows to open water. Instead of a protective halo, I found a <strong>habitat trap</strong>: mussels close to eelgrass were <em>more</em> likely to be toxic. This suggests the physical water retention of meadows outweighs any biological filtering. In the San Juan Islands, risk was high everywhere (&gt;20%), so the whole archipelago seems to act as one big trap.</p>
+            </div>
+            <div class="two-col" style="margin-top:20px">
+                <figure class="figure"><img src="images/habitat-trap-map.png" alt="Map of Puget Sound toxin risk and seagrass" loading="lazy"><figcaption>Toxic shellfish events cluster in the same sheltered inlets where seagrass is most abundant.</figcaption></figure>
+                <figure class="figure"><img src="images/habitat-trap-risk.png" alt="Bar chart: 15.9% toxic within 500 m of seagrass vs 11.5% in reference zone" loading="lazy"><figcaption>15.9% of mussels near seagrass exceeded the regulatory limit, compared with 11.5% in open water.</figcaption></figure>
+            </div>
+            <div class="doc-grid" style="margin-top:20px">
+                <a class="doc-card" href="docs/the-habitat-trap.pdf" target="_blank" rel="noopener"><img src="images/doc-the-habitat-trap.jpg" alt=""><span><span class="doc-type">Research paper &middot; PDF</span><span class="doc-title">The Habitat Trap: A Spatial Analysis of Seagrass Meadows and Shellfish Toxicity in Puget Sound</span></span></a>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">2 &middot; Grow with the Flow</h2>
+            <p class="section-intro">If eelgrass traps toxins by slowing water, how much does a meadow's structure matter? I tested that in the field at Friday Harbor Labs.</p>
+            <div class="highlight-box">
+                <p>Across 6 meadows in the San Juan Islands, denser eelgrass was associated with less water motion inside the meadow (R&sup2; = 0.77). But the pattern hinged on one site, and four of the six meadows actually had <em>more</em> water motion inside than outside. Meadow condition, not just presence, seems to decide whether eelgrass can act as a trap.</p>
+                <p style="margin-top:14px"><a href="friday-harbor.html" class="button">See the full project &rarr;</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="social-ribbon">
+            <a href="mailto:sgvdo@uw.edu">sgvdo@uw.edu</a>
+            <a href="https://www.linkedin.com/in/sophia-von-der-ohe" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://www.instagram.com/vonder.voyage" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.facebook.com/sophia.vonderohe.73/" target="_blank" rel="noopener">Facebook</a>
+        </div>
+        &copy; 2026 Sophia von der Ohe &middot; University of Washington
+    </footer>
+    <script src="site.js"></script>
+</body>
+</html>
