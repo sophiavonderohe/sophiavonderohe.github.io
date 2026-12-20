@@ -42,8 +42,71 @@
                     <a class="button" href="https://www.instagram.com/vonder.voyage" target="_blank" rel="noopener">Follow on Instagram &rarr;</a>
                 </div>
             </div>
-            <!-- OPTIONAL: to show specific Instagram posts here, open a post on instagram.com,
-                 click "..." > "Embed", copy the code, and paste it right here. -->
+            <div id="ig-posts" class="ig-grid"></div>
+        <p style="text-align:center;margin-top:20px"><button id="ig-more" class="button secondary" style="display:none;cursor:pointer;font-family:inherit">Show more posts</button></p>
+        <script>
+            /* INSTAGRAM POSTS: paste the link to each post you want to show, in quotes, separated by commas.
+               Get a link by opening the post on instagram.com and copying the address (or "..." > "Copy link"). */
+            var instagramPosts = [
+                "https://www.instagram.com/p/DdPEtUKmkQA/",
+                "https://www.instagram.com/p/DdPE8heGqbQ/",
+                "https://www.instagram.com/p/DdPFU3mGkTL/",
+                "https://www.instagram.com/p/DdPFoAPmmCt/",
+                "https://www.instagram.com/p/DdPGAdSGlDO/",
+                "https://www.instagram.com/p/DdPGNnaGucG/",
+                "https://www.instagram.com/p/DdPGTU4xCAJ/",
+                "https://www.instagram.com/p/DdPGnhXGGJK/",
+                "https://www.instagram.com/p/DdPG1KhmHj2/",
+                "https://www.instagram.com/p/DdPHHlhmOGC/",
+                "https://www.instagram.com/p/DdPHhiTmPvX/",
+                "https://www.instagram.com/p/DdPH_ZRGFMd/",
+                "https://www.instagram.com/p/DdPIV4_GPam/",
+                "https://www.instagram.com/p/DdPIiq4GBYJ/",
+                "https://www.instagram.com/p/DdPIrsVGAVu/",
+                "https://www.instagram.com/p/DdPI5cUGDza/",
+                "https://www.instagram.com/p/DdPJRP3GAG9/",
+                "https://www.instagram.com/p/DfgMAgnlJJp/",
+                "https://www.instagram.com/p/DfgM4DrFOt0/",
+                "https://www.instagram.com/p/DgljH6uGLLe/",
+                "https://www.instagram.com/p/DTKE2rClLps/",
+                "https://www.instagram.com/p/DTKGQiOlDw8/",
+                "https://www.instagram.com/p/DdPJ-K9mKhm/",
+            ];
+            (function () {
+                var box = document.getElementById('ig-posts');
+                var more = document.getElementById('ig-more');
+                var PER_PAGE = 6, shown = 0, loaded = false;
+                if (!instagramPosts.length) { box.style.display = 'none'; return; }
+                function showNext() {
+                    instagramPosts.slice(shown, shown + PER_PAGE).forEach(function (url) {
+                        var clean = url.split('?')[0];
+                        if (clean.slice(-1) !== '/') clean += '/';
+                        var q = document.createElement('blockquote');
+                        q.className = 'instagram-media';
+                        q.setAttribute('data-instgrm-permalink', clean + '?utm_source=ig_embed');
+                        q.setAttribute('data-instgrm-version', '14');
+                        q.innerHTML = '<a href="' + clean + '" target="_blank" rel="noopener">View this post on Instagram</a>';
+                        box.appendChild(q);
+                    });
+                    shown += PER_PAGE;
+                    more.style.display = shown < instagramPosts.length ? 'inline-block' : 'none';
+                    if (window.instgrm) { window.instgrm.Embeds.process(); }
+                    else if (!loaded) {
+                        loaded = true;
+                        var s = document.createElement('script');
+                        s.async = true; s.src = 'https://www.instagram.com/embed.js';
+                        document.body.appendChild(s);
+                    }
+                }
+                more.addEventListener('click', showNext);
+                showNext();
+            })();
+        </script>
+        <style>
+            .ig-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; margin-top: 24px; align-items: start; }
+            .ig-grid .instagram-media { min-width: 0 !important; width: 100% !important; max-width: 100% !important; margin: 0 !important; }
+            .ig-grid blockquote.instagram-media { background: white; border: 1px solid var(--line); border-radius: 10px; padding: 16px; font-size: 0.9rem; }
+        </style>
         </section>
     </main>
 
