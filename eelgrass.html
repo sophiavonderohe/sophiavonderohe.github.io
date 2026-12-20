@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Eelgrass Research | Sophia von der Ohe</title>
-    <meta name="description" content="Independent research on eelgrass meadows and harmful algal bloom toxicity in Puget Sound.">
+    <meta name="description" content="Research on eelgrass meadows, water flow, and harmful algal bloom toxicity in Puget Sound and the San Juan Islands.">
     <meta name="author" content="Sophia von der Ohe">
     <link rel="icon" type="image/png" href="favicon.png">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
@@ -14,36 +14,36 @@
 
     <header class="page-header has-hero" style="--hero: url('images/eelgrass.jpg')">
         <a href="index.html#research" class="back-link">&larr; Back to research</a><br>
-        <span class="eyebrow">Independent Research &middot; with Dr. Padilla-Gami&ntilde;o &amp; Dr. Trainer</span>
+        <span class="eyebrow">Independent Research &middot; UW</span>
         <h1>Eelgrass Research</h1>
         <p class="subtitle">Are eelgrass meadows a shield against harmful algal blooms, or a trap?</p>
     </header>
 
     <main class="page">
         <div class="fact-bar">
-            <div class="fact"><span class="label">Type</span><span class="value">Independent research</span></div>
             <div class="fact"><span class="label">Dates</span><span class="value">2025 &ndash; Present</span></div>
+            <div class="fact"><span class="label">Mentors</span><span class="value">Dr. Padilla-Gami&ntilde;o, Dr. Trainer &amp; Dr. Wyllie-Echeverria</span></div>
             <div class="fact"><span class="label">Region</span><span class="value">Puget Sound &amp; San Juan Islands</span></div>
-            <div class="fact"><span class="label">Methods</span><span class="value">GIS &middot; R &middot; field surveys</span></div>
+            <div class="fact"><span class="label">Methods</span><span class="value">GIS &middot; R &middot; scientific diving</span></div>
         </div>
         <section class="prose">
-            <p class="lead">Eelgrass (<em>Zostera marina</em>) meadows are among the most important habitats in the Salish Sea. Lab studies have suggested they might also protect nearby shellfish from harmful algal blooms (HABs). My research tests whether that holds up in the real world.</p>
-            <p>The idea, called the <strong>seagrass &ldquo;halo&rdquo; hypothesis</strong>, is that bacteria living on eelgrass suppress toxic algae like <em>Alexandrium</em>. But eelgrass also slows water down, and slow water can hold onto whatever is floating in it. My work asks which effect wins, using two approaches: a basin-wide spatial analysis, then a field experiment on the mechanism behind it.</p>
+            <p class="lead">Eelgrass (<em>Zostera marina</em>) meadows are among the most important habitats in the Salish Sea. Lab studies suggest they might also protect nearby shellfish from harmful algal blooms (HABs). My research tests whether that holds up in the real world.</p>
+            <p>The idea, called the seagrass &ldquo;halo&rdquo; hypothesis, is that bacteria living on eelgrass suppress toxic algae like <em>Alexandrium</em>. But eelgrass also slows water down, and slow water can hold onto whatever is floating in it. I'm asking which effect wins, in two parts: a basin-wide spatial analysis, then an underwater field study of the mechanism. My mentors are Dr. Jacqueline Padilla-Gami&ntilde;o, Dr. Vera Trainer, and Dr. Sandy Wyllie-Echeverria.</p>
         </section>
 
-        <section>
+        <section id="habitat-trap">
             <h2 class="section-title">1 &middot; The Habitat Trap</h2>
-            <p class="section-intro">A spatial analysis of seagrass meadows and shellfish toxicity in Puget Sound, completed over the 2025&ndash;26 school year.</p>
+            <p class="section-intro">A spatial analysis of seagrass meadows and shellfish toxicity in Puget Sound (2025&ndash;26 school year)</p>
             <div class="stat-grid">
                 <div class="stat"><span class="num">33,253</span><p>sentinel blue mussel samples from 10 years of WA Department of Health biotoxin monitoring</p></div>
                 <div class="stat"><span class="num">+46%</span><p>higher odds of exceeding the toxin safety limit within 500&nbsp;m of seagrass (p&nbsp;&lt;&nbsp;0.001)</p></div>
                 <div class="stat"><span class="num">4% &rarr; 16%</span><p>toxicity rate in Kitsap County, open water vs. near meadows</p></div>
             </div>
             <div class="prose" style="margin-top:24px">
-                <p>Using R (<code>sf</code>), I joined every mussel sample to the nearest seagrass meadow in the WA DNR seagrass inventory and compared toxicity near meadows to open water. Instead of a protective halo, I found a <strong>habitat trap</strong>: mussels close to eelgrass were <em>more</em> likely to be toxic. This suggests the physical water retention of meadows outweighs any biological filtering. In the San Juan Islands, risk was high everywhere (&gt;20%), so the whole archipelago seems to act as one big trap.</p>
+                <p>Using R, I joined every mussel sample to the nearest meadow in the WA DNR seagrass inventory and compared toxicity near meadows to open water. Instead of a protective halo, I found a habitat trap: mussels close to eelgrass were more likely to be toxic. That suggests the way meadows hold water in place outweighs any biological filtering. In the San Juan Islands, risk was high everywhere (over 20%), so the whole archipelago seems to act as one big trap.</p>
             </div>
-            <div class="two-col" style="margin-top:20px">
-                <figure class="figure"><img src="images/habitat-trap-map.png" alt="Map of Puget Sound toxin risk and seagrass" loading="lazy"><figcaption>Toxic shellfish events cluster in the same sheltered inlets where seagrass is most abundant.</figcaption></figure>
+            <div class="two-col" style="margin-top:20px;align-items:start">
+                <figure class="figure"><img src="images/habitat-trap-map.png" alt="Map of Puget Sound showing seagrass and toxic shellfish events" loading="lazy"><figcaption>Toxic shellfish events cluster in the same sheltered inlets where seagrass is most abundant.</figcaption></figure>
                 <figure class="figure"><img src="images/habitat-trap-risk.png" alt="Bar chart: 15.9% toxic within 500 m of seagrass vs 11.5% in reference zone" loading="lazy"><figcaption>15.9% of mussels near seagrass exceeded the regulatory limit, compared with 11.5% in open water.</figcaption></figure>
             </div>
             <div class="doc-grid" style="margin-top:20px">
@@ -51,13 +51,38 @@
             </div>
         </section>
 
-        <section>
+        <section id="grow-with-the-flow">
             <h2 class="section-title">2 &middot; Grow with the Flow</h2>
-            <p class="section-intro">If eelgrass traps toxins by slowing water, how much does a meadow's structure matter? I tested that in the field at Friday Harbor Labs.</p>
-            <div class="highlight-box">
-                <p>Across 6 meadows in the San Juan Islands, denser eelgrass was associated with less water motion inside the meadow (R&sup2; = 0.77). But the pattern hinged on one site, and four of the six meadows actually had <em>more</em> water motion inside than outside. Meadow condition, not just presence, seems to decide whether eelgrass can act as a trap.</p>
-                <p style="margin-top:14px"><a href="friday-harbor.html" class="button">See the full project &rarr;</a></p>
+            <p class="section-intro">How eelgrass density shapes water flow (Friday Harbor Labs, summer 2026)</p>
+            <div class="prose">
+                <p>If eelgrass traps toxins by slowing water, how much does a meadow's condition matter? Flume studies show dense eelgrass can slow water up to tenfold, but real meadows are patchy, and many in the San Juans are damaged by boat anchors. I designed this project during the <a href="friday-harbor.html">Marine Subtidal Ecology course</a> and ran it on scuba.</p>
+                <p>At six meadows on San Juan and Shaw Islands, my dive buddy and I counted shoots along three 15&nbsp;m transects per site. To measure water motion, I deployed clod cards (plaster blocks that dissolve faster in moving water) inside and outside each meadow for about two days and compared how much mass they lost.</p>
             </div>
+            <div class="two-col" style="margin:22px 0">
+                <figure class="figure"><img src="images/gwtf-sites-map.jpg" alt="Map of the six study meadows on San Juan and Shaw Islands" loading="lazy"><figcaption>The six study meadows, chosen to span a range of anchoring disturbance.</figcaption></figure>
+                <figure class="figure"><img src="images/gwtf-design.jpg" alt="Illustration of transects, quadrats and clod cards at a site" loading="lazy"><figcaption>Sampling design at each site: three transects with quadrats, plus clod cards inside and outside the meadow.</figcaption></figure>
+            </div>
+            <div class="stat-grid">
+                <div class="stat"><span class="num">~9&times;</span><p>range in shoot density across meadows (6.5&ndash;55.6 shoots/m&sup2;)</p></div>
+                <div class="stat"><span class="num">R&sup2; 0.77</span><p>density predicted water motion (p = 0.022), but the result leaned on one dense meadow</p></div>
+                <div class="stat"><span class="num">2 of 6</span><p>meadows actually slowed the water. In the other four, water moved more inside than outside.</p></div>
+            </div>
+            <div class="two-col" style="margin-top:22px">
+                <figure class="figure"><img src="images/gwtf-density.png" alt="Shoot density vs water motion index" loading="lazy"><figcaption>Shoot density vs. water motion index. Positive values mean the meadow slowed the water.</figcaption></figure>
+                <figure class="figure"><img src="images/gwtf-threshold.png" alt="Apparent transition zone between 23 and 44 shoots per square meter" loading="lazy"><figcaption>Every site below ~23 shoots/m&sup2; reversed the expected pattern; both above ~44 matched it. Nothing was sampled in between.</figcaption></figure>
+            </div>
+            <div class="prose" style="margin-top:20px">
+                <p>The takeaway: a meadow may need a minimum density before it can resist flow, and meadow structure, not shoot count alone, probably decides whether it slows water. That ties back to the Habitat Trap. If the trap effect only happens in dense, intact meadows, disturbed meadows may lose that function before they disappear.</p>
+            </div>
+            <div class="highlight-box" style="margin-top:8px">
+                <p>I presented this work as a poster at the 107th Annual Meeting of the Western Society of Naturalists in Sacramento, CA (November 2026).</p>
+            </div>
+            <div class="doc-grid" style="margin-top:20px">
+                <a class="doc-card" href="docs/grow-with-the-flow-poster.pdf" target="_blank" rel="noopener"><img src="images/doc-gwtf-poster.jpg" alt=""><span><span class="doc-type">WSN poster &middot; PDF</span><span class="doc-title">Grow with the Flow: conference poster</span></span></a>
+                <a class="doc-card" href="docs/grow-with-the-flow-paper.pdf" target="_blank" rel="noopener"><img src="images/doc-grow-with-the-flow-paper.jpg" alt=""><span><span class="doc-type">Research paper &middot; PDF</span><span class="doc-title">Grow with the Flow: How Eelgrass Density Shapes Water Flow</span></span></a>
+                <a class="doc-card" href="docs/grow-with-the-flow-slides.pdf" target="_blank" rel="noopener"><img src="images/doc-grow-with-the-flow-slides.jpg" alt=""><span><span class="doc-type">Slides &middot; PDF</span><span class="doc-title">Grow with the Flow: final presentation</span></span></a>
+            </div>
+            <!-- WSN PHOTOS: add a gallery here, e.g. <div class="gallery"><img src="images/wsn-1.jpg" alt="Presenting my poster at WSN" loading="lazy"></div> -->
         </section>
     </main>
 

@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Paints & Parasites | Sophia von der Ohe</title>
-    <meta name="description" content="Scientific illustrations for an elementary parasitology learning module.">
+    <title>Power to the Parasites! | Sophia von der Ohe</title>
+    <meta name="description" content="Power to the Parasites! A published elementary learning module on parasite biodiversity, with scientific illustrations by Sophia von der Ohe.">
     <meta name="author" content="Sophia von der Ohe">
     <link rel="icon" type="image/png" href="favicon.png">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
@@ -14,16 +14,22 @@
 
     <header class="page-header">
         <a href="wood-lab.html" class="back-link">&larr; Back to Wood Lab</a><br>
-        <span class="eyebrow">Scientific Illustration &middot; Wood Lab</span>
-        <h1>Paints &amp; Parasites</h1>
-        <p class="subtitle">Illustrations for an elementary parasitology learning module</p>
+        <span class="eyebrow">Published Learning Module &middot; Scientific Illustration</span>
+        <h1>Power to the Parasites!</h1>
+        <p class="subtitle">Parasite biodiversity for elementary learners</p>
     </header>
 
     <main class="page">
         <section class="prose" style="margin-top:40px">
-            <p class="lead">These illustrations are for an elementary-school parasitology learning module I'm co-authoring in the Wood Lab. I combine anatomical accuracy with different media, digital line art for the hosts and watercolor for the habitats, to get younger students curious about parasite ecology.</p>
+            <p class="lead">With the Wood Lab, I co-authored a free learning module that introduces elementary students to the hidden world of parasites. I created its scientific illustrations, combining digital line art for the host animals with watercolor for their habitats.</p>
+            <div class="highlight-box">
+                <p style="font-size:0.92rem">Wood CL, Boatman G, Boyd D, Christner SR, Commisso G, Diaz-Morales D, Goldsmith J, Kuhl B, Leslie K, Ortega E, Perales-Macedo DM, Perron B, Thirtyacre J, von der Ohe S, and Whalen CJ. 2026. <em>Power to the parasites! Parasite biodiversity for elementary learners.</em> OER Commons.</p>
+                <p style="margin-top:12px"><a class="button" href="https://oercommons.org/courseware/lesson/143173" target="_blank" rel="noopener">View the module on OER Commons &rarr;</a></p>
+            </div>
         </section>
+
         <section>
+            <h2 class="section-title">The Illustrations</h2>
             <div class="gallery">
             <img src="images/hosts.jpg" alt="Digital illustrations of host animals" loading="lazy">
             <img src="images/parasites-illustration.jpg" alt="Parasite illustrations" loading="lazy">
@@ -36,6 +42,56 @@
             <img src="images/watercolor2.jpg" alt="Watercolor: coral reef" loading="lazy">
         </div>
             <p style="font-size:0.85rem;color:var(--muted);margin-top:8px">Click any image to see it full size.</p>
+        </section>
+
+        <section>
+            <h2 class="section-title">Featured by UW</h2>
+            <p class="section-intro">UW Environmental Excellence highlighted my work in the Wood Lab.</p>
+            <div style="max-width:480px">
+            <div id="ig-posts" class="ig-grid"></div>
+        <p style="text-align:center;margin-top:20px"><button id="ig-more" class="button secondary" style="display:none;cursor:pointer;font-family:inherit">Show more posts</button></p>
+        <script>
+            /* INSTAGRAM POSTS: paste the link to each post you want to show, in quotes, separated by commas.
+               Get a link by opening the post on instagram.com and copying the address (or "..." > "Copy link"). */
+            var instagramPosts = [
+                "https://www.instagram.com/p/DR3NAakDQB1/",
+            ];
+            (function () {
+                var box = document.getElementById('ig-posts');
+                var more = document.getElementById('ig-more');
+                var PER_PAGE = 6, shown = 0, loaded = false;
+                if (!instagramPosts.length) { box.style.display = 'none'; return; }
+                function showNext() {
+                    instagramPosts.slice(shown, shown + PER_PAGE).forEach(function (url) {
+                        var clean = url.split('?')[0];
+                        if (clean.slice(-1) !== '/') clean += '/';
+                        var q = document.createElement('blockquote');
+                        q.className = 'instagram-media';
+                        q.setAttribute('data-instgrm-permalink', clean + '?utm_source=ig_embed');
+                        q.setAttribute('data-instgrm-version', '14');
+                        q.innerHTML = '<a href="' + clean + '" target="_blank" rel="noopener">View this post on Instagram</a>';
+                        box.appendChild(q);
+                    });
+                    shown += PER_PAGE;
+                    more.style.display = shown < instagramPosts.length ? 'inline-block' : 'none';
+                    if (window.instgrm) { window.instgrm.Embeds.process(); }
+                    else if (!loaded) {
+                        loaded = true;
+                        var s = document.createElement('script');
+                        s.async = true; s.src = 'https://www.instagram.com/embed.js';
+                        document.body.appendChild(s);
+                    }
+                }
+                more.addEventListener('click', showNext);
+                showNext();
+            })();
+        </script>
+        <style>
+            .ig-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; margin-top: 24px; align-items: start; }
+            .ig-grid .instagram-media { min-width: 0 !important; width: 100% !important; max-width: 100% !important; margin: 0 !important; }
+            .ig-grid blockquote.instagram-media { background: white; border: 1px solid var(--line); border-radius: 10px; padding: 16px; font-size: 0.9rem; }
+        </style>
+            </div>
         </section>
     </main>
 

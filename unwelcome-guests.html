@@ -4,199 +4,57 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Unwelcome Guests | Sophia von der Ohe</title>
+    <meta name="description" content="Have marine invasions changed native parasite communities in Puget Sound? An R analysis of museum parasite records.">
+    <meta name="author" content="Sophia von der Ohe">
     <link rel="icon" type="image/png" href="favicon.png">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&family=Source+Serif+Pro:wght@400;600&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --navy: #1a3a5f;
-            --teal: #2a9d8f;
-            --light-bg: #f9fbfb;
-            --text-gray: #444;
-        }
-
-        body {
-            font-family: 'Source Serif Pro', serif;
-            margin: 0;
-            background-color: var(--light-bg);
-            color: var(--text-gray);
-            line-height: 1.8;
-            scroll-behavior: smooth;
-        }
-
-        header {
-            background: var(--navy);
-            color: white;
-            padding: 60px 20px;
-            text-align: center;
-        }
-
-        .back-link {
-            display: inline-block;
-            margin-bottom: 20px;
-            color: #a8e6cf;
-            text-decoration: none;
-            font-family: 'Montserrat', sans-serif;
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            font-weight: 600;
-        }
-
-        h1 { font-family: 'Playfair Display', serif; font-size: 2.8rem; margin: 10px 0; }
-        .subtitle { font-family: 'Montserrat', sans-serif; font-weight: 300; font-size: 1.2rem; opacity: 0.9; }
-
-        .article-container {
-            max-width: 1100px;
-            margin: 50px auto;
-            padding: 0 40px;
-            display: grid;
-            grid-template-columns: 220px 1fr;
-            gap: 50px;
-        }
-
-        .sidebar {
-            position: sticky;
-            top: 50px;
-            height: fit-content;
-            font-family: 'Montserrat', sans-serif;
-        }
-
-        .sidebar h4 { font-size: 0.7rem; color: var(--teal); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 15px; }
-        .sidebar ul { list-style: none; padding: 0; }
-        .sidebar li { margin-bottom: 12px; }
-        .sidebar a { text-decoration: none; color: #888; font-size: 0.85rem; transition: 0.3s; }
-        .sidebar a:hover { color: var(--navy); padding-left: 5px; }
-
-        /* Main Content */
-        .paper-content h2 { 
-            font-family: 'Playfair Display', serif; 
-            color: var(--navy); 
-            border-bottom: 1px solid #ddd;
-            padding-bottom: 10px;
-            margin-top: 60px;
-        }
-
-        .abstract {
-            background: white;
-            padding: 30px;
-            border-radius: 8px;
-            font-style: italic;
-            border-left: 4px solid var(--teal);
-            margin-bottom: 40px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.03);
-        }
-
-        /* Hypothesis Box */
-        .hypothesis-container {
-            background-color: #ffffff;
-            border: 1px solid #e0e0e0;
-            border-radius: 8px;
-            padding: 25px;
-            margin: 30px 0;
-            box-shadow: inset 4px 0 0 var(--teal);
-        }
-        
-        .hypothesis-container h3 {
-            margin-top: 0;
-            font-family: 'Montserrat', sans-serif;
-            font-size: 0.9rem;
-            color: var(--navy);
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        .hypothesis-item { margin-bottom: 15px; }
-        .h-title { display: block; font-weight: 600; color: var(--navy); margin-bottom: 3px; }
-        .h-text { font-size: 0.95rem; color: var(--text-gray); line-height: 1.5; }
-
-        /* Figures */
-        .figure-box {
-            background: white;
-            padding: 20px;
-            border: 1px solid #eee;
-            margin: 45px 0;
-            text-align: center;
-        }
-
-        .figure-box img { width: 100%; height: auto; border-radius: 4px; }
-        .caption { 
-            font-family: 'Montserrat', sans-serif; 
-            font-size: 0.85rem; 
-            color: #666; 
-            margin-top: 15px; 
-            line-height: 1.5;
-            text-align: left;
-        }
-
-        @media (max-width: 900px) {
-            .article-container { grid-template-columns: 1fr; }
-            .sidebar { display: none; }
-            h1 { font-size: 2.2rem; }
-        }
-
-        /* Styling for the References Section */
-.references-section {
-    margin-top: 80px;
-    border-top: 1px solid #ddd;
-    padding-top: 40px;
-}
-
-.ref-list {
-    margin-top: 20px;
-}
-
-.ref-item {
-    font-size: 0.9rem;
-    color: #555;
-    line-height: 1.6;
-    margin-bottom: 15px;
-    padding-left: 25px; /* Space for the indent */
-    text-indent: -25px; /* Pulls the first line back to the left */
-}
-
-.ref-item a {
-    color: var(--teal);
-    text-decoration: none;
-}
-
-.ref-item a:hover {
-    text-decoration: underline;
-}
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-    <header>
-        <a href="wood-lab.html" class="back-link">← Back to Wood Lab</a>
+    <header class="page-header has-hero" style="--hero: url('images/parasites-illustration.jpg')">
+        <a href="wood-lab.html" class="back-link">&larr; Back to Wood Lab</a><br>
+        <span class="eyebrow">Wood Lab &middot; Quantitative analysis in R</span>
         <h1>Unwelcome Guests</h1>
-        <div class="subtitle">and Their Even Smaller Guests</div>
+        <p class="subtitle">&hellip;and their even smaller guests: do marine invasions change native parasite communities?</p>
     </header>
 
-    <div class="article-container">
-       <nav class="sidebar">
-    <h4>Sections</h4>
-    <ul>
-        <li><a href="#intro">Introduction</a></li>
-        <li><a href="#hypotheses">Hypotheses</a></li>
-        <li><a href="#methods">Methods</a></li>
-        <li><a href="#results">Results</a></li>
-        <li><a href="#discussion">Discussion</a></li>
-        <li><a href="#references">References</a></li>
-    </ul>
-</nav>
+    <main class="page">
+        <div class="fact-bar">
+            <div class="fact"><span class="label">Type</span><span class="value">Independent analysis</span></div>
+            <div class="fact"><span class="label">Region</span><span class="value">Puget Sound</span></div>
+            <div class="fact"><span class="label">Data</span><span class="value">Museum parasite records + NEMESIS</span></div>
+            <div class="fact"><span class="label">Tools</span><span class="value">R &middot; GLMs</span></div>
+        </div>
+        <section class="prose">
+            <p class="lead">Parasites shape food webs and host populations, but they're almost never monitored. Puget Sound has absorbed more than a century of species introductions. I wanted to know whether those invasions left a mark on the parasites of native fish.</p>
+            <p>I paired long-term parasite records from dissections of museum fish specimens with first-detection dates of non-native species from the NEMESIS database. Then I tested four competing ideas: invaders could bring new parasites (spillover), boost transmission (stress), dilute existing parasites (dilution), or break their life cycles (suppression).</p>
+        </section>
 
-        <main class="paper-content">
-            <div class="abstract">
-                <strong>Project Goal:</strong> To determine whether biological invasions into Puget Sound are associated with long-term changes in native parasite communities at the ecosystem scale.
+        <section>
+            <h2 class="section-title">What I found</h2>
+            <div class="stat-grid">
+                <div class="stat"><span class="num">4</span><p>competing hypotheses, tested for parasite abundance and diversity</p></div>
+                <div class="stat"><span class="num">0 vs. 3 yr</span><p>effects tested both in the same year and with a 3-year lag</p></div>
+                <div class="stat"><span class="num">p &gt; 0.13</span><p>in every correlation and model: no detectable effect of invasions</p></div>
             </div>
+            <div class="prose" style="margin-top:22px">
+                <p>Across correlations and negative binomial models that corrected for sampling effort and long-term trends, invasion activity didn't predict parasite abundance or diversity, either right away or three years later. That doesn't mean invaders are harmless. It suggests Puget Sound's parasite communities are buffered at the ecosystem scale, and that effects may only show up at finer scales or for particular parasites.</p>
+            </div>
+            <div class="two-col" style="margin-top:20px">
+                <figure class="figure"><img src="images/figurei1.png" alt="Scatterplot of invasion events vs parasite abundance" loading="lazy"><figcaption>Invasion events vs. parasite abundance. Each point is a year, sized by the number of fish examined.</figcaption></figure>
+                <figure class="figure"><img src="images/figurei2.png" alt="Scatterplot of invasion events vs parasite diversity" loading="lazy"><figcaption>Invasion events vs. parasite diversity. No significant relationship.</figcaption></figure>
+            </div>
+            <div class="doc-grid" style="margin-top:20px">
+                <a class="doc-card" href="unwelcomeposter.pdf" target="_blank" rel="noopener"><img src="images/unwelcome-poster.jpg" alt=""><span><span class="doc-type">Research poster &middot; PDF</span><span class="doc-title">Unwelcome Guests and Their Even Smaller Guests</span></span></a>
+            </div>
+        </section>
 
-            <div class="figure-box">
-    <a href="unwelcomeposter.pdf" target="_blank" rel="noopener"><img src="images/unwelcome-poster.jpg" alt="Unwelcome Guests Research Poster"></a>
-    <p class="caption">
-        Project poster summarizing the interactions between invasive species and native parasite communities in the Puget Sound. <a href="unwelcomeposter.pdf" target="_blank" rel="noopener">Open the full-size poster (PDF)</a>.
-    </p>
-</div>
-
-            <section id="intro">
+        <section>
+            <details class="full-paper">
+                <summary>Read the full write-up</summary>
+                <div class="prose">
+        <section id="intro">
                 <h2>Introduction</h2>
                 <p>Parasites are integral components of ecological communities, shaping host population dynamics, food-web structure, and biodiversity across trophic levels (Poulin 2007; Lafferty et al. 2008). Despite their importance, parasites are frequently overlooked in ecological monitoring, leaving substantial gaps in our understanding of how human-driven disturbances influence parasite diversity and abundance (Carlson et al. 2020). Because parasite transmission relies on interactions among hosts, intermediate hosts, and environmental conditions, long-term shifts in parasite communities can serve as sensitive indicators of broader ecosystem change (Marcogliese 2005). One major anthropogenic driver capable of restructuring these interactions is the introduction of non-native species.</p>
                 <p>Biological invasions are widespread in marine and estuarine systems and can substantially alter host community composition, trophic pathways, and disease dynamics (Ruiz et al. 1997; Molnar et al. 2008). Several conceptual models predict how invasions may influence parasites in native hosts. The spillover hypothesis (H1) proposes that invaders introduce novel parasites or amplify existing parasite transmission, increasing parasite diversity in native hosts (Daszak et al. 2000). The transmission/stress hypothesis (H2) predicts that invasions elevate parasite abundance by altering host density, behavior, or physiological stress, increasing transmission opportunities (Lafferty & Kuris 2005). Alternatively, the dilution hypothesis (H1 alternative) suggests that parasite diversity may decline when invaders disrupt native transmission pathways or reduce native host density (Keesing et al. 2006). Similarly, the suppression hypothesis (H2 alternative) proposes that parasite abundance may decrease if invaders interrupt life cycles, outcompete native hosts, or shift energy flow away from parasite-dependent pathways (Torchin et al. 2003). Together, these paired hypotheses outline a continuum from parasite amplification to parasite reduction following species introductions.</p>
@@ -206,7 +64,7 @@
 
             <section id="hypotheses">
                 <div class="figure-box">
-                    <img src="images/hypotheses.png" alt="Conceptual Model of Pathways">
+                    <img src="images/hypotheses.png" loading="lazy" alt="Conceptual Model of Pathways">
                     <div class="caption"><strong>Conceptual Model:</strong> Amplification and reduction pathways resulting from species invasion events.</div>
                 </div>
 
@@ -254,25 +112,25 @@
                 <p>Collectively, these results demonstrate that variation in annual marine species invasion activity, whether assessed in the same year or with a three-year temporal lag, does not predict system-wide changes in parasite abundance or parasite diversity in native Puget Sound fishes. Consequently, neither the spillover and transmission/stress hypotheses nor their corresponding alternative dilution and suppression hypotheses were supported at the community scale in this system.</p>
 
                 <div class="figure-box">
-                    <img src="images/figurei1.png" alt="Figure 1">
+                    <img src="images/figurei1.png" loading="lazy" alt="Figure 1">
                     <div class="caption"><strong>Figure 1.</strong> Relationship between annual marine invasions and parasite abundance.</div>
                 <p>Scatterplot showing the relationship between the number of newly established non-native marine species recorded per year and mean parasite abundance in native fishes. Each point represents a calendar year. Point size is scaled by the number of host specimens examined that year (Number of Specimens), reflecting variation in sampling effort. The fitted line shows an ordinary least squares linear regression with 95% confidence interval shading. No significant relationship was detected between invasion activity and parasite abundance.</p>
                 </div>
 
                 <div class="figure-box">
-                    <img src="images/figurei2.png" alt="Figure 2">
+                    <img src="images/figurei2.png" loading="lazy" alt="Figure 2">
                     <div class="caption"><strong>Figure 2.</strong> Relationship between annual marine invasions and parasite diversity.</div>
                <p>Scatterplot showing the relationship between the number of newly established non-native marine species recorded per year and parasite diversity in native fishes. Parasite diversity was calculated as the number of unique parasite taxa observed per year. Each point represents a calendar year, with point size scaled by sampling effort (Number of Specimens). The fitted line shows an ordinary least squares linear regression with 95% confidence interval shading. No significant relationship was detected between invasion activity and parasite diversity.</p>
                 </div>
 
                 <div class="figure-box">
-                    <img src="images/figurei3.png" alt="Figure 3">
+                    <img src="images/figurei3.png" loading="lazy" alt="Figure 3">
                     <div class="caption"><strong>Figure 3.</strong> Three-year lagged relationship between marine invasion activity and parasite abundance.</div>
                 <p>Scatterplot showing the relationship between the number of newly established non-native marine species recorded three years earlier and mean parasite abundance in native fishes. Each point represents a calendar year, and point size is scaled by the number of host specimens examined that year (Number of Specimens), reflecting variation in sampling effort. The fitted line shows an ordinary least squares linear regression with 95% confidence interval shading. No significant lagged relationship was detected between invasion activity and parasite abundance.</p>
                 </div>
 
                 <div class="figure-box">
-                    <img src="images/figurei4.png" alt="Figure 4">
+                    <img src="images/figurei4.png" loading="lazy" alt="Figure 4">
                     <div class="caption"><strong>Figure 4.</strong> Three-year lagged relationship between marine invasion activity and parasite diversity.</div>
                 <p>Scatterplot showing the relationship between the number of newly established non-native marine species recorded three years earlier and parasite diversity in native fishes, calculated as the number of unique parasite taxa observed per year. Each point represents a calendar year, and point size is scaled by annual sampling effort (Number of Records). The fitted line shows an ordinary least squares linear regression with 95% confidence interval shading. No significant lagged relationship was detected between invasion activity and parasite diversity.</p>
                 </div>
@@ -292,7 +150,7 @@
                 <p>In conclusion, this study provides no evidence that marine species invasions in Puget Sound have measurably altered parasite abundance or diversity in native fishes at the system-wide scale examined here. These findings underscore the importance of empirical testing of invasion hypotheses and highlight that biological invasions do not universally increase, suppress, or restructure parasite communities (Ricciardi et al. 2013; Molnar et al. 2008). Instead, invasion effects on disease dynamics appear to be highly system-specific, shaped by ecological context, species identity, and environmental variability (Poulin 2007; Marcogliese 2005). Together, these findings contribute to a growing body of evidence that invasion–disease relationships are not inherently directional and must be evaluated within the ecological and evolutionary context of each system (Lafferty and Kuris 2005; Poulin 2011).</p>
             </section>
 
-<section id="references" class="references-section">
+<section id="references">
     <h2>References</h2>
     <div class="ref-list">
         <div class="ref-item">Carlson, Colin J., et al. "A global parasite conservation plan." <em>Biological Conservation</em> 250 (2020): 108596.</div>
@@ -323,39 +181,20 @@
         <div class="ref-item">Wood, Chelsea L., et al. "A reconstruction of parasite burden reveals one century of climate-associated parasite decline." <em>Proceedings of the National Academy of Sciences</em> 120.3 (2023): e2211903120.</div>
     </div>
 </section>
-            
-        </main>
-    </div>
+                </div>
+            </details>
+        </section>
+    </main>
 
-<style>
-    /* Add this to your <style> section at the top */
-    .references-section {
-        margin-top: 80px;
-        padding-top: 40px;
-        border-top: 2px solid #eee;
-    }
-    
-    .references-section h2 {
-        font-size: 1.5rem;
-        margin-bottom: 30px;
-    }
-
-    .ref-list {
-        font-size: 0.85rem;
-        line-height: 1.6;
-        color: #666;
-    }
-
-    .ref-item {
-        margin-bottom: 15px;
-        padding-left: 30px;
-        text-indent: -30px; /* Creates the hanging indent */
-    }
-</style>
-    
-    <footer style="text-align: center; padding: 60px 20px; color: #999; font-size: 0.8rem; font-family: 'Montserrat';">
-        &copy; 2026 Sophia von der Ohe | University of Washington SAFS
+    <footer class="site-footer">
+        <div class="social-ribbon">
+            <a href="mailto:sgvdo@uw.edu">sgvdo@uw.edu</a>
+            <a href="https://www.linkedin.com/in/sophia-von-der-ohe" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://www.instagram.com/vonder.voyage" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.facebook.com/sophia.vonderohe.73/" target="_blank" rel="noopener">Facebook</a>
+        </div>
+        &copy; 2026 Sophia von der Ohe &middot; University of Washington
     </footer>
-
+    <script src="site.js"></script>
 </body>
 </html>

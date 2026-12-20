@@ -373,3 +373,37 @@ footer.site-footer { background: var(--navy); padding: 46px 20px; margin-top: 70
     .site-preview iframe { height: 420px; }
     .content-grid { grid-template-columns: 1fr; }
 }
+
+/* ---------- Map: grouped pins ---------- */
+.pin-cluster { position: relative; }
+.pin-count {
+    position: absolute; top: -6px; right: -10px;
+    background: var(--navy); color: white;
+    font: 700 11px/18px 'Montserrat', sans-serif;
+    min-width: 18px; height: 18px; padding: 0 4px;
+    border-radius: 9px; text-align: center;
+    border: 2px solid white;
+}
+.leaflet-cluster-spider-leg { stroke: var(--navy); stroke-opacity: 0.6; }
+
+/* ---------- Expandable full paper ---------- */
+details.full-paper {
+    background: white; border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 0 24px;
+}
+details.full-paper summary {
+    cursor: pointer; padding: 18px 0; font-weight: 600; color: var(--navy);
+    list-style: none;
+}
+details.full-paper summary::-webkit-details-marker { display: none; }
+details.full-paper summary::before { content: "+ "; color: var(--teal); font-weight: 700; }
+details.full-paper[open] summary::before { content: "\2013  "; }
+details.full-paper[open] { padding-bottom: 20px; }
+details.full-paper h2 { font-size: 1.4rem; margin: 30px 0 10px; }
+details.full-paper .figure-box { background: var(--light-bg); border-radius: 8px; padding: 14px; margin: 24px 0; }
+details.full-paper .figure-box img { width: 100%; height: auto; display: block; }
+details.full-paper .caption { font-size: 0.85rem; color: var(--muted); margin-top: 8px; }
+details.full-paper .hypothesis-container { border-left: 4px solid var(--teal); padding: 6px 18px; margin: 20px 0; }
+details.full-paper .h-title { display: block; font-weight: 600; color: var(--navy); }
+details.full-paper .h-text { display: block; margin-bottom: 10px; }
+details.full-paper .ref-item { font-size: 0.85rem; color: #555; padding-left: 26px; text-indent: -26px; margin-bottom: 10px; }

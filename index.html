@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sophia von der Ohe | Marine Biology &amp; Environmental Science</title>
-    <meta name="description" content="Portfolio of Sophia von der Ohe, a University of Washington student researching marine ecology, eelgrass and harmful algal blooms, parasites, and conservation.">
+    <meta name="description" content="Portfolio of Sophia von der Ohe, a University of Washington student researching parasites, eelgrass and harmful algal blooms, and amphibians, and leading students outdoors.">
     <meta name="author" content="Sophia von der Ohe">
     <link rel="icon" type="image/png" href="favicon.png">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
@@ -17,6 +17,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="google-site-verification" content="AmQ06UMet4XRzjM63zb1Jj4HO-_CKFeb8uuLy332yYw" />
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
 </head>
 <body>
 
@@ -41,8 +42,8 @@
         </div>
         <div class="intro-text">
             <h2>Hi, I'm Sophia!</h2>
-            <p>I'm a University of Washington undergraduate double majoring in <strong>Marine Biology</strong> and <strong>Environmental Science &amp; Terrestrial Resource Management</strong>, with a minor in <strong>Quantitative Science</strong>.</p>
-            <p>My research has taken me from eelgrass meadows in the San Juan Islands to alpine salamander ponds in Colorado. I use field work, GIS, and R to ask how habitats shape the species that live in them. When I'm not doing research, I'm usually leading students into the backcountry.</p>
+            <p>I'm a University of Washington student double majoring in Marine Biology and Environmental Science &amp; Terrestrial Resource Management, and I'm happiest with wet boots and a field notebook.</p>
+            <p>My research has taken me from eelgrass meadows in the San Juan Islands to alpine salamander ponds in Colorado and frog ponds in the Columbia River Gorge. The question I keep coming back to is how ecosystems respond to change, including the parasites most people never notice. When I'm not in the field or the lab, I'm usually leading students into the backcountry or painting the animals I study.</p>
             <div class="chip-row">
                 <span class="chip">Scientific Diver</span>
                 <span class="chip">PADI Rescue Diver</span>
@@ -55,7 +56,7 @@
 
     <section id="map-section">
         <h2 class="section-title">Experience Map</h2>
-        <p class="section-intro">Click a pin to jump to that project.</p>
+        <p class="section-intro">Hover over a cluster of pins to spread them out, then click a pin to jump to that project.</p>
         <div id="map"></div>
     </section>
 
@@ -68,7 +69,7 @@
                 <div class="card-content">
                     <span class="card-date">Spring 2025 &ndash; Present</span>
                     <h3>Wood Lab (UW SAFS)</h3>
-                    <p>Parasite&ndash;invasive species research in R, lionfish dissection, and a parasitology teaching module.</p>
+                    <p>Parasite&ndash;invasive species dynamics: museum records, pond field work in the Columbia River Gorge, and my capstone.</p>
                 </div>
             </a>
             <a href="eelgrass.html" class="item-card">
@@ -77,16 +78,15 @@
                 <div class="card-content">
                     <span class="card-date">2025 &ndash; Present</span>
                     <h3>Eelgrass Research</h3>
-                    <p>Do eelgrass meadows protect shellfish from toxic algae, or trap it? A 33,000-sample spatial analysis of Puget Sound.</p>
+                    <p>Do eelgrass meadows protect shellfish from toxic algae, or trap it? A Puget Sound spatial analysis and an underwater field study.</p>
                 </div>
             </a>
             <a href="friday-harbor.html" class="item-card">
-                <div class="status-badge new">New</div>
-                <img src="images/fhl-survey-dive.jpg" class="card-img" alt="Friday Harbor Labs" loading="lazy">
+                <img src="images/fhl-diver.jpg" class="card-img" alt="Friday Harbor Labs" loading="lazy">
                 <div class="card-content">
                     <span class="card-date">Summer 2026</span>
                     <h3>Friday Harbor Labs</h3>
-                    <p>Marine Subtidal Ecology, scientific diver certification, and an underwater field study of eelgrass and water flow.</p>
+                    <p>Marine Subtidal Ecology and scientific diver certification in the San Juan Islands.</p>
                 </div>
             </a>
             <a href="onrc.html" class="item-card">
@@ -94,7 +94,7 @@
                 <div class="card-content">
                     <span class="card-date">Summer 2025</span>
                     <h3>Olympic Natural Resources Center</h3>
-                    <p>Forest experiment plots, plant ID, soil and HAB sample processing in Forks, WA, plus a public talk.</p>
+                    <p>Forest experiment plots, plant ID, and soil and HAB sample processing in Forks, WA, plus a public talk.</p>
                 </div>
             </a>
             <a href="rmbl.html" class="item-card">
@@ -102,7 +102,7 @@
                 <div class="card-content">
                     <span class="card-date">Summer 2024 &middot; REU</span>
                     <h3>Rocky Mountain Biological Lab</h3>
-                    <p>Independent field research: do tiger salamanders use biofluorescence to choose mates?</p>
+                    <p>Do tiger salamanders use biofluorescence to choose mates? Independent research, now published in FieldNotes.</p>
                 </div>
             </a>
             <a href="sea-education.html" class="item-card">
@@ -110,7 +110,7 @@
                 <div class="card-content">
                     <span class="card-date">Summer 2022</span>
                     <h3>SEA Education Association</h3>
-                    <p>Oceanographic sampling, navigation, and sail handling aboard the SSV <em>Corwith Cramer</em>.</p>
+                    <p>Two weeks of oceanographic sampling and sailing aboard the SSV <em>Corwith Cramer</em>.</p>
                 </div>
             </a>
         </div>
@@ -125,7 +125,7 @@
                 <div class="card-content">
                     <span class="card-date">May 2024 &ndash; Present</span>
                     <h3>UWild Adventures</h3>
-                    <p>Trip leader for hiking, backpacking, sea kayaking, snowshoeing, and Nordic ski trips.</p>
+                    <p>Trip leader and outdoor educator: backpacking, sea kayaking, snowshoeing, and cross-country skiing.</p>
                 </div>
             </a>
             <a href="peaks-professors.html" class="item-card">
@@ -146,7 +146,7 @@
                 </div>
             </a>
             <a href="heal-the-bay.html" class="item-card">
-                <img src="images/heal-the-bay.jpg" class="card-img" alt="Heal the Bay" loading="lazy">
+                <img src="images/htb-shark-tank.jpg" class="card-img" alt="Heal the Bay" loading="lazy">
                 <div class="card-content">
                     <span class="card-date">2020 &ndash; 2023</span>
                     <h3>Heal the Bay</h3>
@@ -159,20 +159,20 @@
     <section id="conservation">
         <h2 class="section-title">Conservation &amp; Service</h2>
         <div class="content-grid">
+            <a href="hb-club.html" class="item-card">
+                <img src="images/hb-club-clipboard.jpg" class="card-img" alt="Heal the Bay Club" loading="lazy">
+                <div class="card-content">
+                    <span class="card-date">Founder &amp; President</span>
+                    <h3>Heal the Bay Club</h3>
+                    <p>The first high school chapter of Heal the Bay: biweekly beach cleanups, 50+ lbs of trash, and a prize-winning trash sculpture.</p>
+                </div>
+            </a>
             <a href="conservation-dives.html" class="item-card">
-                <img src="images/dives.jpg" class="card-img" alt="Conservation Dives" loading="lazy">
+                <img src="images/bali-cots-closeup.jpg" class="card-img" alt="Conservation Dives" loading="lazy">
                 <div class="card-content">
                     <span class="card-date">Bali &middot; Belize</span>
                     <h3>Conservation Dives</h3>
                     <p>Lionfish removal, crown-of-thorns starfish removal, and reef restoration.</p>
-                </div>
-            </a>
-            <a href="hb-club.html" class="item-card">
-                <div class="card-img placeholder">Heal the Bay Club</div>
-                <div class="card-content">
-                    <span class="card-date">Founder &amp; President</span>
-                    <h3>Heal the Bay Club</h3>
-                    <p>The environmental service and advocacy club I started in high school.</p>
                 </div>
             </a>
             <a href="nmf.html" class="item-card">
@@ -183,22 +183,6 @@
                     <p>Surveyed 121 teens on why so few know about the endangered Southern Resident orcas.</p>
                 </div>
             </a>
-            <a href="boreal-toad.html" class="item-card">
-                <img src="images/boreal-toad.jpg" class="card-img" alt="Colorado Parks and Wildlife" loading="lazy">
-                <div class="card-content">
-                    <span class="card-date">Volunteer</span>
-                    <h3>Colorado Parks and Wildlife</h3>
-                    <p>Boreal toad recovery in Carbondale, CO.</p>
-                </div>
-            </a>
-            <a href="pack-forest.html" class="item-card">
-                <img src="images/pack-forest.jpg" class="card-img" alt="Pack Forest, Ettl Lab" loading="lazy">
-                <div class="card-content">
-                    <span class="card-date">Volunteer</span>
-                    <h3>Pack Forest, Ettl Lab</h3>
-                    <p>Redwood reintroduction project at UW's Pack Forest.</p>
-                </div>
-            </a>
         </div>
     </section>
 
@@ -206,11 +190,11 @@
         <h2 class="section-title">Scientific Illustration</h2>
         <div class="content-grid">
             <a href="wood-lab-illustrations.html" class="item-card">
-                <img src="images/hosts.jpg" class="card-img top" alt="Paints &amp; Parasites" loading="lazy">
+                <img src="images/hosts.jpg" class="card-img top" alt="Power to the Parasites!" loading="lazy">
                 <div class="card-content">
-                    <span class="card-date">Scientific illustration</span>
-                    <h3>Paints &amp; Parasites</h3>
-                    <p>Digital and watercolor illustrations for an elementary parasitology learning module.</p>
+                    <span class="card-date">Published &middot; 2026</span>
+                    <h3>Power to the Parasites!</h3>
+                    <p>Digital and watercolor illustrations for a published elementary learning module on parasite biodiversity.</p>
                 </div>
             </a>
         </div>
@@ -231,10 +215,19 @@
             <div class="skill-box">
                 <h3>Field &amp; Lab</h3>
                 <ul>
-                    <li>Subtidal surveys (transects, quadrats)</li>
+                    <li>Scientific diving &amp; subtidal surveys</li>
+                    <li>Pond sampling, dissection &amp; parasite ID</li>
                     <li>Forest inventory &amp; plant ID</li>
-                    <li>Dissection &amp; parasite ID</li>
                     <li>Water, soil &amp; HAB sample processing</li>
+                </ul>
+            </div>
+            <div class="skill-box">
+                <h3>Publications &amp; Presentations</h3>
+                <ul>
+                    <li><a href="wood-lab-illustrations.html">Power to the Parasites!</a> (OER Commons, 2026)</li>
+                    <li><a href="rmbl.html">Glow and Behold</a> (FieldNotes, Winter 2025)</li>
+                    <li><a href="eelgrass.html#grow-with-the-flow">Grow with the Flow</a>, poster at the Western Society of Naturalists (2026)</li>
+                    <li>FieldNotes editorial board (Winter 2027)</li>
                 </ul>
             </div>
             <div class="skill-box">
@@ -250,6 +243,7 @@
                 <ul>
                     <li>UW Honors Program</li>
                     <li>UW Purple and Gold Scholarship</li>
+                    <li>O'Neill Quinn Immersive Learning Fund &amp; SAFS Boots in the Mud Fund (2026)</li>
                     <li>UW Dean's List (Autumn '24, Winter '25, Autumn '25)</li>
                     <li>AP Scholar with Distinction</li>
                     <li>CSF Sealbearer</li>
@@ -259,26 +253,34 @@
     </section>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
     <script>
     document.addEventListener('DOMContentLoaded', function () {
-        var map = L.map('map', { scrollWheelZoom: false, worldCopyJump: true });
-        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-            attribution: '&copy; OpenStreetMap contributors', maxZoom: 18
+        var map = L.map('map', { scrollWheelZoom: false, worldCopyJump: true, maxZoom: 13 });
+
+        // Esri ocean basemap (seafloor shading) + place-name labels on top
+        L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Base/MapServer/tile/{z}/{y}/{x}', {
+            attribution: 'Tiles &copy; Esri &mdash; Sources: GEBCO, NOAA, CHS, OSU, UNH, CSUMB, National Geographic, DeLorme, NAVTEQ, and Esri',
+            maxZoom: 13
+        }).addTo(map);
+        L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Reference/MapServer/tile/{z}/{y}/{x}', {
+            maxZoom: 13
         }).addTo(map);
 
         /* To add a pin: copy a line and change the name, [latitude, longitude], and page. */
         var locations = [
             {n: "Wood Lab", c: [47.6515, -122.3129], u: "wood-lab.html"},
-            {n: "Eelgrass Research", c: [47.6515, -122.3129], u: "eelgrass.html"},
+            {n: "Eelgrass Research", c: [47.6520, -122.3135], u: "eelgrass.html"},
             {n: "Peaks & Professors", c: [47.6548, -122.3078], u: "peaks-professors.html"},
             {n: "UWild Adventures", c: [47.6503, -122.3038], u: "uwild.html"},
             {n: "Seattle Aquarium", c: [47.6075, -122.3431], u: "seattle-aquarium.html"},
             {n: "Friday Harbor Labs", c: [48.5454, -123.0125], u: "friday-harbor.html"},
             {n: "ONRC Forks", c: [47.9423, -124.3854], u: "onrc.html"},
-            {n: "Pack Forest", c: [46.8427, -122.2893], u: "pack-forest.html"},
+            {n: "Pack Forest", c: [46.8427, -122.2893], u: "onrc.html#pack-forest"},
+            {n: "Columbia River Gorge", c: [45.7000, -121.3000], u: "columbia-gorge.html"},
             {n: "RMBL, Colorado", c: [38.9586, -106.9878], u: "rmbl.html"},
-            {n: "Boreal Toad Recovery", c: [39.4022, -107.2112], u: "boreal-toad.html"},
-            {n: "SEA, Woods Hole", c: [41.5265, -70.6731], u: "sea-education.html"},
+            {n: "Boreal Toad Recovery", c: [39.4022, -107.2112], u: "rmbl.html#boreal-toad"},
+            {n: "SEA Expedition", c: [41.5265, -70.6731], u: "sea-education.html"},
             {n: "Heal the Bay", c: [34.0101, -118.4961], u: "heal-the-bay.html"},
             {n: "Heal the Bay Club", c: [34.0483, -118.5204], u: "hb-club.html"},
             {n: "NMMF San Diego", c: [32.7231, -117.2346], u: "nmf.html"},
@@ -286,27 +288,44 @@
             {n: "Bali Reef Restoration", c: [-8.1481, 114.6540], u: "conservation-dives.html"}
         ];
 
+        var PIN = 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon-2x.png';
         var icon = L.divIcon({
             className: '',
-            html: '<div class="pin-container"><img class="pin-icon" alt="" src="https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon-2x.png"></div>',
+            html: '<div class="pin-container"><img class="pin-icon" alt="" src="' + PIN + '"></div>',
             iconSize: [25, 41], iconAnchor: [12, 41], tooltipAnchor: [0, -34]
         });
 
-        var seen = {}, bounds = [];
-        locations.forEach(function (loc) {
-            var lat = loc.c[0], lng = loc.c[1];
-            var key = lat.toFixed(2) + ':' + lng.toFixed(2);
-            if (seen[key]) {               // nudge pins that share a spot so both are clickable
-                var k = seen[key]++;
-                lat += Math.cos(k * 0.8) * 0.005 * k;
-                lng += Math.sin(k * 0.8) * 0.005 * k;
-            } else { seen[key] = 1; }
-            L.marker([lat, lng], { icon: icon })
-                .addTo(map)
-                .bindTooltip(loc.n)
-                .on('click', function () { window.location.href = loc.u; });
-            bounds.push([lat, lng]);
+        // Pins that sit close together are grouped; hovering a group fans the pins out.
+        var group = L.markerClusterGroup({
+            maxClusterRadius: 40,
+            showCoverageOnHover: false,
+            zoomToBoundsOnClick: false,
+            spiderfyDistanceMultiplier: 1.6,
+            iconCreateFunction: function (cluster) {
+                return L.divIcon({
+                    className: '',
+                    html: '<div class="pin-container pin-cluster"><img class="pin-icon" alt="" src="' + PIN + '"><span class="pin-count">' + cluster.getChildCount() + '</span></div>',
+                    iconSize: [25, 41], iconAnchor: [12, 41]
+                });
+            }
         });
+        var open = null;
+        function spread(e) {
+            if (open && open !== e.layer) { open.unspiderfy(); }
+            e.layer.spiderfy(); open = e.layer;
+        }
+        group.on('clustermouseover', spread);
+        group.on('clusterclick', spread);   // tap to spread on phones
+
+        var bounds = [];
+        locations.forEach(function (loc) {
+            L.marker(loc.c, { icon: icon })
+                .bindTooltip(loc.n)
+                .on('click', function () { window.location.href = loc.u; })
+                .addTo(group);
+            bounds.push(loc.c);
+        });
+        map.addLayer(group);
 
         // Open the map showing every pin
         map.fitBounds(bounds, { padding: [30, 30] });
