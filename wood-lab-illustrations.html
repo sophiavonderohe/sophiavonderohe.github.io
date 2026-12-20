@@ -4,202 +4,50 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Paints & Parasites | Sophia von der Ohe</title>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --navy: #1a3a5f;
-            --teal: #2a9d8f;
-            --light-bg: #f4f7f6;
-            --accent: #a8e6cf;
-        }
-
-        body {
-            font-family: 'Montserrat', sans-serif;
-            margin: 0;
-            background-color: var(--light-bg);
-            color: #333;
-        }
-
-        header {
-            background: var(--navy);
-            color: white;
-            padding: 40px 20px;
-            text-align: center;
-        }
-
-        .back-link {
-            display: inline-block;
-            margin-bottom: 15px;
-            color: var(--accent);
-            text-decoration: none;
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            font-weight: 600;
-        }
-
-        h1 { font-family: 'Playfair Display', serif; font-style: italic; font-size: 2.8rem; margin: 0; }
-        
-        .description {
-            max-width: 700px;
-            margin: 30px auto;
-            text-align: center;
-            font-size: 1rem;
-            color: #555;
-            padding: 0 20px;
-        }
-
-        /* The Masonry Gallery Layout */
-        .gallery-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 20px;
-            column-count: 3; /* Creates the fitted vertical columns */
-            column-gap: 20px;
-        }
-
-        @media (max-width: 900px) { .gallery-container { column-count: 2; } }
-        @media (max-width: 600px) { .gallery-container { column-count: 1; } }
-
-        .gallery-item {
-            display: inline-block; /* Essential for masonry */
-            width: 100%;
-            margin-bottom: 20px;
-            background: white;
-            padding: 10px;
-            border-radius: 4px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-            cursor: pointer;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            transform: rotate(-1deg); /* Default tilt */
-        }
-
-        .gallery-item:nth-child(even) { transform: rotate(1.5deg); }
-
-        .gallery-item:hover {
-            transform: rotate(0deg) scale(1.02);
-            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-            z-index: 10;
-        }
-
-        .gallery-item img {
-            width: 100%;
-            height: auto; /* Fits to the image's natural size */
-            display: block;
-            border-radius: 2px;
-        }
-
-        /* Full Screen Lightbox Styles */
-        #lightbox {
-            display: none;
-            position: fixed;
-            z-index: 2000;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0,0,0,0.95);
-            justify-content: center;
-            align-items: center;
-        }
-
-        #lightbox img {
-            max-width: 85%;
-            max-height: 85%;
-            border: 8px solid white;
-        }
-
-        .nav-btn {
-            position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
-            background: rgba(255,255,255,0.1);
-            color: white;
-            border: none;
-            padding: 20px;
-            cursor: pointer;
-            font-size: 2rem;
-            transition: 0.3s;
-        }
-
-        .nav-btn:hover { background: rgba(255,255,255,0.3); }
-        #prev-btn { left: 10px; }
-        #next-btn { right: 10px; }
-        
-        .close-btn {
-            position: absolute;
-            top: 20px;
-            right: 30px;
-            color: white;
-            font-size: 3rem;
-            cursor: pointer;
-        }
-    </style>
+    <meta name="description" content="Scientific illustrations for an elementary parasitology learning module.">
+    <meta name="author" content="Sophia von der Ohe">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-    <header>
-        <a href="wood-lab.html" class="back-link">← Back to Wood Lab</a>
-        <h1>Paints & Parasites</h1>
+    <header class="page-header">
+        <a href="wood-lab.html" class="back-link">&larr; Back to Wood Lab</a><br>
+        <span class="eyebrow">Scientific Illustration &middot; Wood Lab</span>
+        <h1>Paints &amp; Parasites</h1>
+        <p class="subtitle">Illustrations for an elementary parasitology learning module</p>
     </header>
 
-    <div class="description">
-        <p>A collection of scientific illustrations created for an elementary parasitology learning module. By combining anatomical accuracy with multiple mediums, these pieces aim to inspire curiosity about parasite ecology in younger students.</p>
-    </div>
+    <main class="page">
+        <section class="prose" style="margin-top:40px">
+            <p class="lead">These illustrations are for an elementary-school parasitology learning module I'm co-authoring in the Wood Lab. I combine anatomical accuracy with different media, digital line art for the hosts and watercolor for the habitats, to get younger students curious about parasite ecology.</p>
+        </section>
+        <section>
+            <div class="gallery">
+            <img src="images/hosts.jpg" alt="Digital illustrations of host animals" loading="lazy">
+            <img src="images/parasites-illustration.jpg" alt="Parasite illustrations" loading="lazy">
+            <img src="images/labpeople.jpg" alt="Illustrated scientists in the lab" loading="lazy">
+            <img src="images/watercolor1.jpg" alt="Watercolor: redwood forest stream" loading="lazy">
+            <img src="images/watercolor5.jpg" alt="Watercolor" loading="lazy">
+            <img src="images/watercolor6.jpg" alt="Watercolor" loading="lazy">
+            <img src="images/watercolor4.jpg" alt="Watercolor" loading="lazy">
+            <img src="images/watercolor3.jpg" alt="Watercolor" loading="lazy">
+            <img src="images/watercolor2.jpg" alt="Watercolor: coral reef" loading="lazy">
+        </div>
+            <p style="font-size:0.85rem;color:var(--muted);margin-top:8px">Click any image to see it full size.</p>
+        </section>
+    </main>
 
-    <div class="gallery-container" id="gallery">
-        <div class="gallery-item"><img src="labpeople-thumb.jpg" alt="Lab Activity"></div>
-        <div class="gallery-item"><img src="parasites-thumb.JPG" alt="Parasite Study"></div>
-        <div class="gallery-item"><img src="hosts-thumb.png" alt="Hosts"></div>
-        <div class="gallery-item"><img src="watercolor1-thumb.jpg" alt="Watercolor 1"></div>
-        <div class="gallery-item"><img src="watercolor5-thumb.jpg" alt="Watercolor 5"></div>
-        <div class="gallery-item"><img src="watercolor6-thumb.jpg" alt="Watercolor 6"></div>
-        <div class="gallery-item"><img src="watercolor4-thumb.jpg" alt="Watercolor 4"></div>
-        <div class="gallery-item"><img src="watercolor3-thumb.jpg" alt="Watercolor 3"></div>
-        <div class="gallery-item"><img src="watercolor2-thumb.jpg" alt="Watercolor 2"></div>
-    </div>
-
-    <div id="lightbox">
-        <span class="close-btn" onclick="closeLightbox()">&times;</span>
-        <button class="nav-btn" id="prev-btn" onclick="changeImage(-1)">&#10094;</button>
-        <img id="lightbox-img" src="">
-        <button class="nav-btn" id="next-btn" onclick="changeImage(1)">&#10095;</button>
-    </div>
-
-    <script>
-        let currentIndex = 0;
-        const images = Array.from(document.querySelectorAll('.gallery-item img'));
-        const lightbox = document.getElementById('lightbox');
-        const lightboxImg = document.getElementById('lightbox-img');
-
-        // Add click events to all gallery items
-        document.querySelectorAll('.gallery-item').forEach((item, index) => {
-            item.addEventListener('click', () => {
-                currentIndex = index;
-                showImage();
-            });
-        });
-
-        function showImage() {
-            lightboxImg.src = images[currentIndex].src;
-            lightbox.style.display = 'flex';
-        }
-
-        function changeImage(direction) {
-            currentIndex += direction;
-            if (currentIndex >= images.length) currentIndex = 0;
-            if (currentIndex < 0) currentIndex = images.length - 1;
-            showImage();
-        }
-
-        function closeLightbox() {
-            lightbox.style.display = 'none';
-        }
-
-        // Close when clicking background (but not the image)
-        lightbox.addEventListener('click', (e) => {
-            if (e.target === lightbox) closeLightbox();
-        });
-    </script>
-
+    <footer class="site-footer">
+        <div class="social-ribbon">
+            <a href="mailto:sgvdo@uw.edu">sgvdo@uw.edu</a>
+            <a href="https://www.linkedin.com/in/sophia-von-der-ohe" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://www.instagram.com/vonder.voyage" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.facebook.com/sophia.vonderohe.73/" target="_blank" rel="noopener">Facebook</a>
+        </div>
+        &copy; 2026 Sophia von der Ohe &middot; University of Washington
+    </footer>
+    <script src="site.js"></script>
 </body>
 </html>
